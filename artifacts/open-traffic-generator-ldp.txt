@@ -11,7 +11,6 @@ module: open-traffic-generator-ldp
         |     +--ro sessions-initialized?       otg-types:counter64
         |     +--ro sessions-open-received?     otg-types:counter64
         |     +--ro sessions-open-sent?         otg-types:counter64
-        |     +--ro sessions-operational?       otg-types:counter64
         |     +--ro out-notifications?          otg-types:counter64
         |     +--ro in-notifications?           otg-types:counter64
         |     +--ro out-label-mappings?         otg-types:counter64
@@ -26,6 +25,7 @@ module: open-traffic-generator-ldp
         |     +--ro in-label-abort-requests?    otg-types:counter64
         |     +--ro ingress-lsps-up?            otg-types:counter64
         |     +--ro egress-lsps-up?             otg-types:counter64
+        |     +--ro ipv4-adjacencies-up?        otg-types:counter64
         +--ro ipv4-bindings
            +--ro ipv4-binding* [prefix prefix-length peer-lsr-id peer-label-space-id]
               +--ro prefix                 -> ../state/prefix
